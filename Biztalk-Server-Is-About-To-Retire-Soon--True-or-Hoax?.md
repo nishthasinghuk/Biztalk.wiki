@@ -1,0 +1,19 @@
+_Last year, there was a rumor all around stating that Biztalk server is about to retire very soon or at least take a back seat to products like Azure LogicApps. Although, being a [Biztalk Consultant](https://www.tatvasoft.co.uk/technology/biztalk-development-consulting.php) I often avoid any discussion on the “Is BizTalk Dead” meme, but I’m feeling frisky and thought I’d provide a bit of analysis and opinion on the topic._
+
+If we look back in June 2013, Microsoft released BizTalk services as a crucial part of its cloud strategy. BizTalk services ended up providing out-of-the-box, cloud to on-premises and line-of-business application integration for SAP, Oracle EBS, SQL server and PeopleSoft. Which means the user could easily connect with any HTTP, FTP, SFTP, or REST data source, as well as route messages by using various Azure artifacts such as Service Bus queues, Topics, SQL Database, and Blob storage. With the introduction of Biztalk services, a gap was filled by taking familiar all the features available on-premises in BizTalk Server and make them available for the Azure cloud without the need to set up architecture.
+<div style="text-align:center">
+![Biztalk Server is about to retire. True or False?](https://i.imgur.com/LXfjbTn.jpg)
+</div>
+In the year 2017, Microsoft announced the retirement of the product saying, “Azure Logic Apps by saying that it not only meets but exceeds the capabilities found in BizTalk Services. The main idea was to simplify customer experience across enterprise integration services. For those who have no idea what is Azure LogicApps, it’s an integration engine that resides in the cloud and helps to facilitate hybrid integration – there is no need for two products doing the same thing.
+
+## The rumor about Biztalk server retirement
+
+One of the possible reasons for the rise of such rumor is that a generic sounding product name like BizTalk Services which can be easily confused with the totality of BizTalk Server services. I am sure you must have come across this Chinese proverb, what is told in the ear of a man is often heard a hundred miles away. Which means Biztalk services could be easily misunderstood as Biztalk server services.
+
+Now as Microsoft has its Cloud first vision that some may have interpreted the Biztalk services retirement as the first step in a move to retire [Biztalk Server](https://www.microsoft.com/en-in/cloud-platform/biztalk). After all, we all know how Microsoft extensively markets Azure products/services foremost. Thus, it becomes very easy to see how an idea could be born that on-premises integration was somehow to be phased out. However, BizTalk server and Azure Logic Apps certainly overlap but on-premises still holds its own space.
+
+### Basically, Microsoft Is Not Competing Against Itself  
+
+In spite of rapid adaption of cloud-based applications, there is still a ray of hope for an efficient way to let these systems communicate with legacy software. The tech giant knows it very well and is not going to shoot itself in the foot by ending the still very much needed on-premises product. BizTalk Server is not being pitted against the Cloud which means products like [Azure Logic Apps](https://azure.microsoft.com/en-in/services/logic-apps/), customers will be surrounded with multiple options.
+
+Considering the harsh reality, many organizations either choose not to or cannot move entirely to the cloud for very good reasons. And this is why BizTalk Server will continue to be a mainstay of the Microsoft Application Platform for the foreseeable future. Depending on the organization's individual needs, BizTalk Server, or Azure LogicApps, or a hybrid of both will do the job of enterprise integration.
